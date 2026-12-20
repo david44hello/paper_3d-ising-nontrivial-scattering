@@ -1,0 +1,55 @@
+-- Copyright (C) Dave Goel 2026--now. Licensed under the Apache License 2.0; see LICENSE.
+module
+
+import IsingNontrivialScattering
+
+#check @IsingNontrivialScattering.thm_main_scattering
+#print axioms IsingNontrivialScattering.thm_main_scattering
+#check @IsingNontrivialScattering.prop_oddspectrum_even_gap
+#print axioms IsingNontrivialScattering.prop_oddspectrum_even_gap
+#check @IsingNontrivialScattering.prop_oddspectrum_odd_discrete
+#print axioms IsingNontrivialScattering.prop_oddspectrum_odd_discrete
+#check @IsingNontrivialScattering.sec2_continuum_thresholds
+#print axioms IsingNontrivialScattering.sec2_continuum_thresholds
+#check @IsingNontrivialScattering.lem_productgap
+#print axioms IsingNontrivialScattering.lem_productgap
+#check @IsingNontrivialScattering.lem_fourrows
+#print axioms IsingNontrivialScattering.lem_fourrows
+#check @IsingNontrivialScattering.prop_strict
+#print axioms IsingNontrivialScattering.prop_strict
+#check @IsingNontrivialScattering.prop_fixedisk
+#print axioms IsingNontrivialScattering.prop_fixedisk
+#check @IsingNontrivialScattering.lem_lszdouble
+#print axioms IsingNontrivialScattering.lem_lszdouble
+#check @IsingNontrivialScattering.lem_lszsource
+#print axioms IsingNontrivialScattering.lem_lszsource
+#check @IsingNontrivialScattering.prop_lszphysical
+#print axioms IsingNontrivialScattering.prop_lszphysical
+#check @IsingNontrivialScattering.cor_lszangles
+#print axioms IsingNontrivialScattering.cor_lszangles
+#check @IsingNontrivialScattering.sec2_twisted_trace_doubling
+#print axioms IsingNontrivialScattering.sec2_twisted_trace_doubling
+#check @IsingNontrivialScattering.sec2_odd_quadruple_threshold
+#print axioms IsingNontrivialScattering.sec2_odd_quadruple_threshold
+#check @IsingNontrivialScattering.sec2_dyadic_count_and_sampling
+#print axioms IsingNontrivialScattering.sec2_dyadic_count_and_sampling
+#check @IsingNontrivialScattering.sec2_multiparticle_kinematics
+#print axioms IsingNontrivialScattering.sec2_multiparticle_kinematics
+#check @IsingNontrivialScattering.sec3_filter_poly_properties
+#print axioms IsingNontrivialScattering.sec3_filter_poly_properties
+#check @IsingNontrivialScattering.sec3_pair_coords_geometry
+#print axioms IsingNontrivialScattering.sec3_pair_coords_geometry
+#check @IsingNontrivialScattering.sec4_volume_limit_fourrows
+#print axioms IsingNontrivialScattering.sec4_volume_limit_fourrows
+#check @IsingNontrivialScattering.sec4_subthreshold_pole_limit
+#print axioms IsingNontrivialScattering.sec4_subthreshold_pole_limit
+#check @IsingNontrivialScattering.sec5_two_regime_decay
+#print axioms IsingNontrivialScattering.sec5_two_regime_decay
+#check @IsingNontrivialScattering.sec6_lsz_kernel_onshell
+#print axioms IsingNontrivialScattering.sec6_lsz_kernel_onshell
+#check @IsingNontrivialScattering.sec6_boost_kinematics
+#print axioms IsingNontrivialScattering.sec6_boost_kinematics
+#check @IsingNontrivialScattering.sec6_disjoint_arcs_exist
+#print axioms IsingNontrivialScattering.sec6_disjoint_arcs_exist
+#check @IsingNontrivialScattering.interfaces_nonvacuous
+#print axioms IsingNontrivialScattering.interfaces_nonvacuous

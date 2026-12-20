@@ -60,14 +60,17 @@ on a Euclidean four-point function after all four external poles
 are removed. We continue this quantity to physical wave packets
 by isolating a low-energy spectral measure and evaluating two
 external energy poles. The proof requires no assumption of
-asymptotic completeness.\footnotemark[2]\textsuperscript{,}\footnotemark[3]
+asymptotic completeness. To the extent permitted by Mathlib, these
+results are verified in Lean.\footnotemark[2]\textsuperscript{,}\footnotemark[3]
 \end{abstract}
 \footnotetext[1]{Public chronology (all times UTC; \href{https://github.com/david44hello/paper_3d-ising-nontrivial-scattering/tree/main/timestamps}{timestamp proofs} on GitHub):
 \begin{itemize}[leftmargin=1.05em,topsep=0.5pt,itemsep=0.2pt,parsep=0pt]
 \item \textbf{2026-12-20} --- v1 (GitHub, tag \texttt{v1}): Full PDF and \LaTeX{} source posted publicly at \url{https://github.com/david44hello/paper_3d-ising-nontrivial-scattering/tree/v1}
 \item \textbf{2026-12-20, 10:02 UTC} --- v1 (Zenodo / DataCite DOI): Registered \href{https://doi.org/10.5281/zenodo.25446360}{doi:10.5281/zenodo.25446360} --- latest version at \href{https://doi.org/10.5281/zenodo.25446359}{doi:10.5281/zenodo.25446359}
+\item \textbf{2026-12-20} --- v2 (GitHub, tag \texttt{v2}): Lean~4 formalization, PDF, and \LaTeX{} source at \url{https://github.com/david44hello/paper_3d-ising-nontrivial-scattering/tree/v2}
+\item \textbf{2026-12-20, 11:40 UTC} --- v2 (Zenodo / DataCite DOI): Registered \href{https://doi.org/10.5281/zenodo.25448736}{doi:10.5281/zenodo.25448736}
 \end{itemize}}
-\footnotetext[2]{Lean formalization forthcoming.}
+\footnotetext[2]{To the extent permitted by Mathlib, these results are verified in Lean~4 (zero custom axioms; checked with \texttt{lake comparator} using \texttt{nanoda 0.4.32}). Lean source:\\ \url{https://github.com/david44hello/paper_3d-ising-nontrivial-scattering/tree/v2/lean}\\ Details: thirteen conditional deductions cover every numbered claim (Theorem~1.1, Propositions~2.1, 4.2, 5.1, and~6.3, Lemmas~3.1, 4.1, 6.1, and~6.2, and Corollary~6.4) together with the Section~2.3 continuum thresholds and Section~5 two-regime decay from explicit hypotheses; eleven unconditional Mathlib theorems verify twisted-cycle Perron elimination and quartic trace comparison, odd-quadruple parity and dyadic sampling bounds, multiparticle kinematics, filter-polynomial and pair-coordinate bounds, the volume and Yukawa-pole limits, external-pole removal, boost kinematics, and disjoint open arcs, plus one consistency theorem whose seven abstract witnesses do not realize a common physical field. Cited external results (\cite{Hot,Goel211,Bubble,Huang,Matos}) and unformalized lattice and field construction, cylinder and slab bounds, odd sampling through $b<3m$, recurrence, measure and convergence, amputation, transform implication, cleared convolution, Cook-limit, jump-evaluation, separation, and continuation steps remain supplied as explicit hypotheses.}
 \footnotetext[3]{Polished version of paper forthcoming.}
 
 \section{The scattering question}\label{sec:setup}

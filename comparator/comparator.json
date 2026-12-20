@@ -1,0 +1,38 @@
+{
+  "challenge_module": "Challenge",
+  "solution_module": "IsingNontrivialScattering",
+  "definition_names": [],
+  "theorem_names": [
+    "IsingNontrivialScattering.thm_main_scattering",
+    "IsingNontrivialScattering.prop_oddspectrum_even_gap",
+    "IsingNontrivialScattering.prop_oddspectrum_odd_discrete",
+    "IsingNontrivialScattering.sec2_continuum_thresholds",
+    "IsingNontrivialScattering.lem_productgap",
+    "IsingNontrivialScattering.lem_fourrows",
+    "IsingNontrivialScattering.prop_strict",
+    "IsingNontrivialScattering.prop_fixedisk",
+    "IsingNontrivialScattering.lem_lszdouble",
+    "IsingNontrivialScattering.lem_lszsource",
+    "IsingNontrivialScattering.prop_lszphysical",
+    "IsingNontrivialScattering.cor_lszangles",
+    "IsingNontrivialScattering.sec2_twisted_trace_doubling",
+    "IsingNontrivialScattering.sec2_odd_quadruple_threshold",
+    "IsingNontrivialScattering.sec2_dyadic_count_and_sampling",
+    "IsingNontrivialScattering.sec2_multiparticle_kinematics",
+    "IsingNontrivialScattering.sec3_filter_poly_properties",
+    "IsingNontrivialScattering.sec3_pair_coords_geometry",
+    "IsingNontrivialScattering.sec4_volume_limit_fourrows",
+    "IsingNontrivialScattering.sec4_subthreshold_pole_limit",
+    "IsingNontrivialScattering.sec5_two_regime_decay",
+    "IsingNontrivialScattering.sec6_lsz_kernel_onshell",
+    "IsingNontrivialScattering.sec6_boost_kinematics",
+    "IsingNontrivialScattering.sec6_disjoint_arcs_exist",
+    "IsingNontrivialScattering.interfaces_nonvacuous"
+  ],
+  "permitted_axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "enable_nanoda": true
+}
