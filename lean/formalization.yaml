@@ -1,0 +1,235 @@
+version: v0.4
+project:
+  name: >-
+    Nontrivial two-particle scattering in the 3D Ising scaling limit, from named inputs
+  description: >-
+    The theorems are about every system with the properties listed in the input structures. That
+    the scaling limit of the three-dimensional Ising model has them is the content of two earlier
+    preprints by the same author, of the cited work of Huang, and of the literature on
+    reconstruction. Lean does not construct this limit here and does not show that it is such a
+    system. Twelve compared theorems state all main results of the paper: Theorem 1.1,
+    Propositions 2.1(a), 2.1(b), 4.2, 5.1 and 6.3, Lemmas 3.1, 4.1, 6.1 and 6.2, Corollary 6.4,
+    and the continuum thresholds of Section 2.3. From the inputs Lean proves the gap 2m in the even
+    sector; for every b < 3m, that only finitely many isolated odd mass shells lie at or below b,
+    each with finite oddMult (a parameter: OddRowLimit asks for k orthonormal vectors of that mass for
+    every finite k up to it); the decay of the
+    amputated connected four-point function along every axis; a weighted lower bound for the
+    four-current density and the strict sign of the amputated four-point function below threshold;
+    on a fixed neighborhood of the threshold, the splitting of its transform into a holomorphic part
+    and a Cauchy integral over the energies [2m, B], with the bound B of FixedDiskSystem, which
+    continues it away from this real cut; the norm convergence of ordered pair states to scattering
+    states; and from these that for every nonempty open energy interval close enough above the
+    threshold 2m, every ball of positive radius about zero total spatial momentum and every
+    pair of nonempty open arcs of directions there are packets with nonzero two-particle amplitude. No main step of the paper is
+    assumed.
+    A few short standard steps are part of the inputs and are not proved separately; status.scope
+    lists them.
+  authors: [Dave Goel]
+  license: Apache-2.0
+  responsible_maintainers: [Dave Goel]
+classification:
+  arxiv: [math-ph, math.PR]
+  msc2020: ["82B20", "81T08", "81U20", "82B27"]
+sources:
+- title: "Particles Proven to Scatter in 3D Ising Field Theory"
+  authors: [Dave Goel]
+  id: 10.5281/zenodo.25446359
+  type: paper
+  location: https://doi.org/10.5281/zenodo.25446359
+  relationship: formalizes
+  note: >-
+    Preprint, December 20, 2026. 10.5281/zenodo.25446359 is the concept DOI for all versions
+    (version 1: doi:10.5281/zenodo.25446360; version 2: doi:10.5281/zenodo.25448736). The Lean
+    files follow version 2 (mathematics unchanged since version 1) and cover all numbered results
+    and the continuum thresholds of Section 2.3.
+- title: "3D Ising Field Theory Proven Unique with a Mass Gap Above the Curie Point"
+  authors: [Dave Goel]
+  id: 10.5281/zenodo.25438018
+  type: paper
+  location: https://doi.org/10.5281/zenodo.25438018
+  relationship: other
+  note: >-
+    Same-author preprint (2026; not yet published or independently refereed). Source of the thermal
+    scaling limit behind all input structures.
+- title: "Stable Particles and Scattering States Proven in the 3D Ising Scaling Limit"
+  authors: [Dave Goel]
+  id: 10.5281/zenodo.25438636
+  type: paper
+  location: https://doi.org/10.5281/zenodo.25438636
+  relationship: other
+  note: >-
+    Same-author preprint (2026; not yet published or independently refereed). Source of the
+    structures OddSpectrumSystem, EvenRowLimit, OddRowLimit, SourceDecaySystem, SourceSlabLimit,
+    FourCurrentSystem, FourCurrentTestedField, FixedDiskSystem, PairSpectralLimit and
+    SpinPairFieldLimit (Theorems 1.1 and 2.1, Lemmas 4.2 to 4.4 and 5.2, Propositions 5.3 and 5.4,
+    Sections 2.1, 5.1 and 5.3), and of the scale bounds and moment limits in
+    FourCurrentLatticeLimit.
+- title: "Construction of the three-dimensional Ising conformal field theory"
+  authors: [T. C. Huang]
+  id: https://hexagonmath.org/2612.02399v2
+  type: paper
+  location: https://hexagonmath.org/2612.02399v2
+  relationship: other
+  note: >-
+    Preprint (2026). Source of the two-current identity (2.5) and the four-current inequality
+    (2.13) of Proposition 2.2 in FourCurrentLatticeLimit.
+- title: "Distributions in CFT II. Minkowski Space"
+  authors: [P. Kravchuk, J. Qiao, S. Rychkov]
+  id: 10.1007/JHEP08(2021)094
+  type: paper
+  location: https://doi.org/10.1007/JHEP08(2021)094
+  relationship: other
+  note: >-
+    JHEP 08 (2021) 094 (published; arXiv:2104.02090v2). Section 6.7.1, (6.92) to (6.97), prints the
+    scalar products of ordered Euclidean pairs and pairs of Wightman fields for compactly supported
+    tests. Source of the field hpairE_eq_field2 in SpinPairFieldLimit (Lemma 6.2, Proposition 6.3,
+    Corollary 6.4 and Theorem 1.1).
+related_formalizations:
+- id: https://github.com/david44hello/paper_3d-ising-nontrivial-scattering/tree/9bd8980df29d088856f8c822a51605fa3c610367/lean
+  relationship: builds-on
+  note: >-
+    The Lean files published with version 2 of the same paper (tag v2). Those earlier statements
+    took many steps of the paper as hypotheses. The present statements do not; they prove the main
+    results from the named inputs.
+- id: https://github.com/david44hello/paper_3d-ising-stable-particles-scattering/tree/9490bf6b01e89bf1ab4ccf1a30d71f69e02436b2/lean
+  relationship: other
+  note: >-
+    The Lean files published with version 2 of the second earlier paper listed above. They are a
+    separate package. Nothing is imported from it, and no theorem here uses it.
+prover:
+  name: Lean
+  version: v4.35.0
+dependencies:
+- name: mathlib
+  version: v4.35.0
+artifacts:
+  lean_root: .
+  lean_toolchain: lean-toolchain
+  lakefile: lakefile.toml
+  lake_manifest: lake-manifest.json
+  challenge_module: RegistryChallenge
+  solution_module: RegistrySolution
+  comparator_config: comparator.json
+  verification_script: scripts/check.sh
+  readme: README.md
+  reading_guide: WHAT_TO_READ.md
+  claim_map: CLAIM_MAP.tsv
+  axiom_probe: PrintAxioms.lean
+  frozen_manifest: FROZEN_STATEMENTS_SHA256SUMS
+summary:
+  title: >-
+    Nontrivial two-particle scattering in the 3D Ising scaling limit, from named inputs
+  abstract: >-
+    Machine-checked proofs in Lean 4 of the twelve main results of the source paper, for every
+    system with the properties listed in the input structures: the mass gap 2m in the even sector,
+    for every b < 3m only finitely many isolated odd mass shells at or below b, decay of the
+    amputated connected four-point function, the strict sign of the amputated four-point function
+    below threshold, the splitting of its transform near the threshold into a holomorphic part and a
+    Cauchy integral over the energies [2m, B], which continues it away from this real cut, the
+    convergence of ordered pair states to scattering states, and, for every nonempty open energy
+    interval close enough above the threshold 2m, packets with nontrivial two-to-two scattering,
+    including scattering between arcs of directions that are disjoint up to sign. The scaling limit
+    itself is not constructed in Lean.
+status:
+  completeness: conditional
+  scope: >-
+    The twelve compared theorems cover all main results of the paper. They are conditional on the
+    input structures. Limitations and modeling choices: (1) Lean does not construct the scaling
+    limit of the Ising model and does not prove that it has the listed properties; the sources are
+    two preprints by the same author, a preprint of Huang, and the literature on reconstruction.
+    (2) A few short standard steps of the paper are part of the inputs and are not proved
+    separately: rounding to lattice rows and mesh cells; the uniform two-point bound and the exhaustion by finite boxes in the
+    proof of Lemma 4.1; the rescaling of the spins in Huang's inequalities; jointly measurable densities
+    for the measures of Section 5; parity of the row vectors and of vectors made
+    from pairs of fields, and density of the chosen vectors in the continuum; the mass decomposition of the odd sector, asked for at every
+    odd mass and used only below 3m; the derivatives in Lemma 3.1, which enter through the test
+    functions; and the equality of vectors with equal scalar products. (3) The library contains an
+    example for each of the five base structures. It contains none for the seven structures
+    EvenRowLimit, OddRowLimit, SourceSlabLimit, FourCurrentLatticeLimit, FourCurrentTestedField,
+    PairSpectralLimit and SpinPairFieldLimit, and it does not prove that all inputs hold together:
+    the intended example for all of them at once is the scaling limit of the second preprint, with
+    the inequalities of Huang.
+    (4) OddSpectrumSystem asks for a real inner-product space and not for completeness. The even
+    spectrum is defined with even vectors orthogonal to the vacuum vector. In the intended instance
+    the complex physical space is read as a real one, and massWeight and semigroupForm leave out the
+    vacuum part; the structures do not ask for this. (5) oddMult is a parameter: OddRowLimit asks
+    for k orthonormal vectors of a given odd mass for every k up to oddMult. The intended choice is
+    the true multiplicity; that this choice has the property belongs to the intended instance and is
+    not proved in Lean. (6) The laws of the
+    scattering maps Wout and Win, and all conclusions about them, are for smooth, compactly
+    supported momentum profiles; asymptotic completeness is neither assumed nor proved.
+  sorry_count: 0
+  sorry_in_definitions: 0
+  axioms: [propext, Classical.choice, Quot.sound]
+automation:
+  methods:
+  - method: agent
+    models: []
+    tool_setup: Written with the help of AI.
+fidelity:
+  divergences: >-
+    The compared statements match the printed results under the named inputs. Differences in form:
+    (1) Lemma 3.1 bounds the fourth cumulant of amputated fields with smooth tests that are
+    supported within distance 2 of the four centers and have moment bounds uniform in the centers;
+    the printed four-point function and its derivatives are choices of such tests. (2)
+    Proposition 5.1 and Lemma 6.1 state measure-valued functions by densities and bounded tests.
+    (3) Proposition 6.3 asks for vanishing of the amplitude only for packets in one small region of
+    energy and momentum, which is less than the printed assumption. (4) In Lemma 6.1 and
+    Proposition 6.3 the double-kernel system is constructed in the conclusion.
+review:
+  status: agent-reviewed
+  reviewers: []
+  notes: >-
+    The statements were compared with the paper, and the proofs were checked with Lean's kernel
+    and lake comparator.
+alignment:
+  namespace: IsingNontrivialScattering
+  statements:
+  - source: "Theorem 1.1 (for every nonempty open energy interval close enough above 2m, every ball of positive radius about zero total spatial momentum and every pair of nonempty open arcs of directions, packets with nonzero two-to-two amplitude, with deflection for arcs that are disjoint up to sign; and different incoming and outgoing maps), proved given FixedDiskSystem, FourCurrentLatticeLimit, FourCurrentTestedField, SourceSlabLimit, PairSpectralLimit and SpinPairFieldLimit."
+    lean: IsingNontrivialScattering.thm_main_scattering
+    module: RegistryChallenge
+    status: proved
+  - source: "Proposition 2.1(a) (every nonvacuum even invariant mass is at least 2m), proved given OddSpectrumSystem and EvenRowLimit."
+    lean: IsingNontrivialScattering.prop_oddspectrum_even_gap
+    module: RegistryChallenge
+    status: proved
+  - source: "Proposition 2.1(b) (finitely many isolated odd mass shells up to every b below 3m, with finite oddMult, a parameter: OddRowLimit asks for k orthonormal vectors of that mass for every finite k up to it; the intended choice is the true multiplicity), proved given OddSpectrumSystem and OddRowLimit."
+    lean: IsingNontrivialScattering.prop_oddspectrum_odd_discrete
+    module: RegistryChallenge
+    status: proved
+  - source: "Section 2.3 (the continuum thresholds 2m and 3m are attained), proved given OddSpectrumSystem."
+    lean: IsingNontrivialScattering.sec2_continuum_thresholds
+    module: RegistryChallenge
+    status: proved
+  - source: "Lemma 3.1 (decay of the amputated connected four-point function along every unit axis and in the diameter), proved given SourceDecaySystem and SourceSlabLimit."
+    lean: IsingNontrivialScattering.lem_productgap
+    module: RegistryChallenge
+    status: proved
+  - source: "Lemma 4.1 (for momenta in two opposite pairs, all shorter than m: weighted lower bound for the transform of the four-current density), proved given FourCurrentSystem and FourCurrentLatticeLimit."
+    lean: IsingNontrivialScattering.lem_fourrows
+    module: RegistryChallenge
+    status: proved
+  - source: "Proposition 4.2 (for 0 < z < 2m at the forward momenta: strictly negative amputated four-point function), proved given FourCurrentSystem, FourCurrentLatticeLimit, FourCurrentTestedField and SourceSlabLimit."
+    lean: IsingNontrivialScattering.prop_strict
+    module: RegistryChallenge
+    status: proved
+  - source: "Proposition 5.1 (on a fixed neighborhood of the threshold: splitting of the transform of the amputated four-point function into a holomorphic part and a Cauchy integral over the energies [2m, B], which continues it away from this real cut), proved given FixedDiskSystem, FourCurrentLatticeLimit, FourCurrentTestedField, SourceSlabLimit and PairSpectralLimit."
+    lean: IsingNontrivialScattering.prop_fixedisk
+    module: RegistryChallenge
+    status: proved
+  - source: "Lemma 6.1 (for time separations s, s' > 2: double-kernel representation, its holomorphy and the formula on the mass shell), proved given FixedDiskSystem, FourCurrentLatticeLimit, FourCurrentTestedField, SourceSlabLimit and PairSpectralLimit."
+    lean: IsingNontrivialScattering.lem_lszdouble
+    module: RegistryChallenge
+    status: proved
+  - source: "Lemma 6.2 (for s > 2, c > s/2 + 1, an energy cutoff near 2m and smooth compactly supported profiles with disjoint velocities: norm convergence of evolved ordered pair states to scattering states), proved given FourCurrentSystem, SourceSlabLimit and SpinPairFieldLimit."
+    lean: IsingNontrivialScattering.lem_lszsource
+    module: RegistryChallenge
+    status: proved
+  - source: "Proposition 6.3 (for s, s' > 2: if the amplitude vanishes for all packets on one small region near the threshold, the boundary values vanish there in all directions), proved given FixedDiskSystem, FourCurrentLatticeLimit, FourCurrentTestedField, SourceSlabLimit, PairSpectralLimit and SpinPairFieldLimit."
+    lean: IsingNontrivialScattering.prop_lszphysical
+    module: RegistryChallenge
+    status: proved
+  - source: "Corollary 6.4 (for every nonempty open energy interval close enough above 2m, every ball of positive radius about zero total spatial momentum and every pair of nonempty open arcs of directions, packets with nonzero amplitude), proved given FixedDiskSystem, FourCurrentLatticeLimit, FourCurrentTestedField, SourceSlabLimit, PairSpectralLimit and SpinPairFieldLimit."
+    lean: IsingNontrivialScattering.cor_lszangles
+    module: RegistryChallenge
+    status: proved
