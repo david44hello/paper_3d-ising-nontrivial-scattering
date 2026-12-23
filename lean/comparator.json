@@ -1,0 +1,25 @@
+{
+  "challenge_module": "RegistryChallenge",
+  "solution_module": "RegistrySolution",
+  "definition_names": [],
+  "theorem_names": [
+    "IsingNontrivialScattering.thm_main_scattering",
+    "IsingNontrivialScattering.prop_oddspectrum_even_gap",
+    "IsingNontrivialScattering.prop_oddspectrum_odd_discrete",
+    "IsingNontrivialScattering.sec2_continuum_thresholds",
+    "IsingNontrivialScattering.lem_productgap",
+    "IsingNontrivialScattering.lem_fourrows",
+    "IsingNontrivialScattering.prop_strict",
+    "IsingNontrivialScattering.prop_fixedisk",
+    "IsingNontrivialScattering.lem_lszdouble",
+    "IsingNontrivialScattering.lem_lszsource",
+    "IsingNontrivialScattering.prop_lszphysical",
+    "IsingNontrivialScattering.cor_lszangles"
+  ],
+  "permitted_axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "enable_nanoda": true
+}
