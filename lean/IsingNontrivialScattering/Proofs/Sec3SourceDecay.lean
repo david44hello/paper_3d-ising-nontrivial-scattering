@@ -3,6 +3,8 @@ module
 
 public import IsingNontrivialScattering.Defs.Core
 public import IsingNontrivialScattering.Defs.PaperInterfaces
+import IsingNontrivialScattering.Proofs.Sec3Group5Join
+import IsingNontrivialScattering.Proofs.Sec3SlabDerive
 import Mathlib.Analysis.SpecificLimits.Basic
 import Mathlib.Tactic.FinCases
 import Mathlib.Tactic.Linarith
@@ -302,7 +304,7 @@ theorem sec3_pair_coords_geometry :
       · simp only [subthresholdMomenta, add3, normSq3, dot3]; nlinarith
       · exact absurd rfl hij
 
-theorem lem_productgap (S : SourceDecaySystem) (k : ℕ) :
+theorem lem_productgap (S : SourceDecaySystem) (SL : SourceSlabLimit S) (k : ℕ) :
     ∃ C : ℝ, 0 < C ∧
       (∀ (x : Fin 4 → Vec3) (e : Vec3), normSq3 e = 1 →
         let g := projGaps e x
@@ -310,7 +312,16 @@ theorem lem_productgap (S : SourceDecaySystem) (k : ℕ) :
           Real.exp (-S.M * (g.1 + g.2.2) - 2 * S.m * g.2.1)) ∧
       (∀ x : Fin 4 → Vec3,
         S.UjDerivAbs k x ≤ C * (1 + fourDiam x) ^ 2 * Real.exp (-2 * S.m * fourDiam x)) := by
-  obtain ⟨C, hC_pos, hbound⟩ := S.axis_gamma_bound k
+  obtain ⟨C₂, B_slab, hC₂, hB_slab, hcov, hslab_no_mid, hslab_mid⟩ :=
+    sec3_derive_hcov_and_slab_bounds S SL
+  obtain ⟨C, hC_pos, hbound_u⟩ :=
+    sec3_derive_axis_gamma_bound S.P S.m S.M S.hm_pos S.hM_lower S.a S.C₀ C₂ B_slab
+      S.hC₀ hC₂ hB_slab S.ha_meas S.ha_int S.ha_mom hcov hslab_no_mid hslab_mid k
+  have hbound : ∀ γ : ℝ, 0 < γ → γ < S.m → ∀ (x : Fin 4 → Vec3) (e : Vec3), normSq3 e = 1 →
+      let g := projGaps e x
+      S.UjDerivAbs k x ≤ C * (1 + fourDiam x) ^ 2 *
+        Real.exp (-S.M * (g.1 + g.2.2) - 2 * γ * g.2.1) :=
+    fun γ hγ0 hγm x e he => hbound_u γ hγ0 hγm x e he
   have haxis : ∀ (x : Fin 4 → Vec3) (e : Vec3), normSq3 e = 1 →
       let g := projGaps e x
       S.UjDerivAbs k x ≤ C * (1 + fourDiam x) ^ 2 *

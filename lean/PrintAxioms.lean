@@ -27,6 +27,10 @@ import IsingNontrivialScattering
 #print axioms IsingNontrivialScattering.prop_lszphysical
 #check @IsingNontrivialScattering.cor_lszangles
 #print axioms IsingNontrivialScattering.cor_lszangles
+#check @IsingNontrivialScattering.sec2_random_current_switching_eq22
+#print axioms IsingNontrivialScattering.sec2_random_current_switching_eq22
+#check @IsingNontrivialScattering.sec2_cylinder_exhaustion_gap
+#print axioms IsingNontrivialScattering.sec2_cylinder_exhaustion_gap
 #check @IsingNontrivialScattering.sec2_twisted_trace_doubling
 #print axioms IsingNontrivialScattering.sec2_twisted_trace_doubling
 #check @IsingNontrivialScattering.sec2_odd_quadruple_threshold
@@ -41,14 +45,28 @@ import IsingNontrivialScattering
 #print axioms IsingNontrivialScattering.sec3_pair_coords_geometry
 #check @IsingNontrivialScattering.sec4_volume_limit_fourrows
 #print axioms IsingNontrivialScattering.sec4_volume_limit_fourrows
-#check @IsingNontrivialScattering.sec4_subthreshold_pole_limit
-#print axioms IsingNontrivialScattering.sec4_subthreshold_pole_limit
+#check @IsingNontrivialScattering.sec4_lattice_weighted_eq44
+#print axioms IsingNontrivialScattering.sec4_lattice_weighted_eq44
+#check @IsingNontrivialScattering.sec4_yukawa_pole_and_limit
+#print axioms IsingNontrivialScattering.sec4_yukawa_pole_and_limit
 #check @IsingNontrivialScattering.sec5_two_regime_decay
 #print axioms IsingNontrivialScattering.sec5_two_regime_decay
+#check @IsingNontrivialScattering.sec5_pair_small_and_ct
+#print axioms IsingNontrivialScattering.sec5_pair_small_and_ct
 #check @IsingNontrivialScattering.sec6_lsz_kernel_onshell
 #print axioms IsingNontrivialScattering.sec6_lsz_kernel_onshell
+#check @IsingNontrivialScattering.sec6_cook_source_core
+#print axioms IsingNontrivialScattering.sec6_cook_source_core
+#check @IsingNontrivialScattering.sec6_subthreshold_boost_and_cauchy
+#print axioms IsingNontrivialScattering.sec6_subthreshold_boost_and_cauchy
+#check @IsingNontrivialScattering.sec6_halfline_pole_asymptotics
+#print axioms IsingNontrivialScattering.sec6_halfline_pole_asymptotics
+#check @IsingNontrivialScattering.sec6_iterated_pole_asymptotics
+#print axioms IsingNontrivialScattering.sec6_iterated_pole_asymptotics
 #check @IsingNontrivialScattering.sec6_boost_kinematics
 #print axioms IsingNontrivialScattering.sec6_boost_kinematics
+#check @IsingNontrivialScattering.sec6_boundary_continuation
+#print axioms IsingNontrivialScattering.sec6_boundary_continuation
 #check @IsingNontrivialScattering.sec6_disjoint_arcs_exist
 #print axioms IsingNontrivialScattering.sec6_disjoint_arcs_exist
 #check @IsingNontrivialScattering.interfaces_nonvacuous

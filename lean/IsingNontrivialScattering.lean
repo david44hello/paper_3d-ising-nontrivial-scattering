@@ -4,3 +4,5 @@ module
 public import IsingNontrivialScattering.Defs.Core
 public import IsingNontrivialScattering.Defs.PaperInterfaces
 public import IsingNontrivialScattering.Paper.Statements
+public import IsingNontrivialScattering.Proofs.LatticeSampling
+public import IsingNontrivialScattering.Proofs.Sec6AllConvergence
