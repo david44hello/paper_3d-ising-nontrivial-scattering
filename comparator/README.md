@@ -1,6 +1,6 @@
 # Lake Comparator Configuration
 
-This directory contains the independent `lake comparator` challenge file (`Challenge.lean`),
+This directory contains the separate `lake comparator` challenge file (`Challenge.lean`),
 the target configuration (`comparator.json`), and the comparator Lake configuration (`lakefile.toml`).
 
 ## Running locally
